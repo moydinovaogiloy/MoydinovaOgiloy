@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaxsiy Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Bosh sahifa</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Men haqimda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Ko'nikmalar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Loyihalar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Aloqa</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-gradient"></div>
+        <div class="container">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <h1 class="hero-title fade-in">Salom, men <span class="highlight">O'g'iloy</span></h1>
+                    <p class="hero-subtitle fade-in">Full Stack Web Developer</p>
+                    <p class="hero-description fade-in">Zamonaviy web texnologiyalari bilan yuqori sifatli, tezkor va zamonaviy web ilovalar yarataman.</p>
+                    <a href="#projects" class="cta-button fade-in">Loyihalarimni ko'ring</a>
+                </div>
+                <div class="hero-image">
+                    <!-- Bu yerga o'zingizning rasm faylingizni joylashtiring (masalan: hero.jpg) -->
+                    <img src="rasm1.jpg" alt="O'g'iloy portreti" class="hero-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Men haqimda</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="80" fill="#38BDF8" opacity="0.3"/>
+                            <circle cx="100" cy="85" r="30" fill="#38BDF8"/>
+                            <path d="M 60 140 Q 60 120 100 120 Q 140 120 140 140 L 140 160 L 60 160 Z" fill="#38BDF8"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>
+                        Men professional web developer bo'lib, 5 yildan ortiq tajribaga egaman. 
+                        Frontend va backend texnologiyalarida kuchli bilimim bor. Foydalanuvchi 
+                        tajribasiga e'tibor berib, zamonaviy va funksional web ilovalar yarataman.
+                    </p>
+                    <p>
+                        Men ishlagan loyihalar orasida e-commerce platformalari, korporativ 
+                        web-saytlar, CRM tizimlari va boshqa murakkab ilovalar bor. Har bir 
+                        loyihada eng so'nggi texnologiyalardan foydalanib, kod sifatini 
+                        yuqori darajada saqlayman.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Bajarilgan loyihalar</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>5+</h3>
+                            <p>Yillik tajriba</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>30+</h3>
+                            <p>Mamnun mijozlar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Ko'nikmalar</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML/CSS</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Database</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Git</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Docker</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AWS</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-progress="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Loyihalar</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank">Ko'rish</a>
+                            <a href="#" class="project-link" target="_blank">Kod</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platforma</h3>
+                        <p>
+                            React va Node.js yordamida yaratilgan to'liq funksional e-commerce 
+                            platformasi. To'lov tizimi, mahsulot boshqaruvi va foydalanuvchi 
+                            paneli bilan jihozlangan.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank">Ko'rish</a>
+                            <a href="#" class="project-link" target="_blank">Kod</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>
+                            Jamoalar uchun yaratilgan vazifa boshqaruv tizimi. Real-time 
+                            yangilanishlar, fayl almashish va loyiha boshqaruvi funksiyalari 
+                            bilan ta'minlangan.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">Socket.io</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank">Ko'rish</a>
+                            <a href="#" class="project-link" target="_blank">Kod</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p>
+                            Zamonaviy va responsive dizayn bilan yaratilgan shaxsiy portfolio 
+                            veb-sayti. Animatsiyalar, interaktiv elementlar va SEO optimizatsiyasi 
+                            bilan jihozlangan.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Aloqa</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Bog'laning</h3>
+                    <p>
+                        Men bilan aloqaga chiqishni xohlasangiz, quyidagi ma'lumotlardan 
+                        foydalaning yoki kontakt formasini to'ldiring.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:moydinovaogiloy550@gmail.com" class="contact-link">
+                            <span class="contact-icon">✉️</span>
+                            <span>moydinovaogiloy550@gmail.com</span>
+                        </a>
+                        <a href="Abduvohidovna" class="contact-link" target="_blank">
+                            <span class="contact-icon">📱</span>
+                            <span>Abduvohidovna</span>
+                        </a>
+                        <a href="https://github.com/username" class="contact-link" target="_blank">
+                            <span class="contact-icon">💻</span>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="ISMINGIZ" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Xabaringiz" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Xabar yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Shaxsiy Portfolio. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
